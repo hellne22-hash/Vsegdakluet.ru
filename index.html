@@ -2,21 +2,35 @@
 <title>Всегда клюёт — рыболовный магазин в Георгиевске</title>
 <meta name="description" content="Товары для рыбалки и кемпинга. Георгиевск, ул. Вехова, 7. Тел. +7 906 464-86-96.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0a2a4a"><meta name="apple-mobile-web-app-title" content="Всегда клюёт">
+<meta name="theme-color" content="#f6f7f5"><meta name="apple-mobile-web-app-title" content="Всегда клюёт">
 <style>
-:root{--deep:#0a2a4a;--water:#1d4e74;--float:#ff5a1f;--foam:#fbf7ea;--ink:#10262b}
-*{box-sizing:border-box;margin:0}body{font:17px/1.55 system-ui,sans-serif;background:var(--foam);color:var(--ink);padding-bottom:calc(84px + env(safe-area-inset-bottom))}
-header{background:linear-gradient(var(--water),var(--deep));color:#fff;padding:calc(32px + env(safe-area-inset-top)) 20px 48px}
-.w{max-width:720px;margin:auto}header img{display:block;width:100%;max-width:360px;margin:auto;border-radius:50%}header .w{text-align:center}
-h1{font-size:clamp(44px,13vw,82px);line-height:1;margin:20px 0 12px;font-weight:900}
-h2{font-size:28px;margin:0 0 16px}section{padding:36px 20px}
-a{color:var(--water)}.b{display:inline-block;background:var(--float);color:#10262b;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:40px;margin:8px 8px 0 0}
-.b.o{background:none;color:inherit;border:2px solid currentColor}
-li{list-style:none}ul{padding:0}.p li{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px dotted var(--water)}.p b{white-space:nowrap}
-blockquote{border-left:5px solid var(--float);padding-left:14px;margin-bottom:22px}cite{display:block;font-style:normal;font-weight:700}
-footer{font-size:13px;padding:24px 20px;background:var(--deep);color:#cfe3e2}footer a{color:#fff}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--deep)}
-nav a{flex:1;margin:0;text-align:center;color:#fff}nav .b:first-child{color:#10262b}
+:root{--ink:#172b38;--blue:#31566b;--blue-soft:#e9f0f2;--accent:#d98258;--paper:#f6f7f5;--white:#fff;--muted:#71808a;--line:#e4e9e8}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);padding-bottom:calc(82px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+.w{max-width:720px;margin:auto}
+header{background:linear-gradient(145deg,#edf2f1,#e5ecee);color:var(--ink);padding:calc(28px + env(safe-area-inset-top)) 20px 34px}
+header img{display:block;width:min(72vw,270px);height:auto;margin:0 auto 20px;border-radius:50%}header .w{text-align:center}
+h1{font-size:clamp(34px,9vw,54px);line-height:1.04;letter-spacing:-.045em;font-weight:750;margin:8px 0 12px}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.025em;font-weight:700;color:var(--ink);margin:0 0 15px}
+header p{max-width:440px;margin:0 auto;color:#526673;font-size:15px}
+section{padding:30px 20px;border-bottom:1px solid var(--line)}
+a{color:var(--blue)}.b{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none;padding:12px 17px;border-radius:15px;margin:7px 7px 0 0;font-size:14px;min-height:46px}
+.b.o{background:#fff;color:var(--blue);border:1px solid #d5dfe1}
+li{list-style:none}ul{padding:0}.p{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 16px}
+.p li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}.p li:last-child{border-bottom:0}.p b{white-space:nowrap;color:var(--blue);font-size:15px}
+blockquote{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:15px 16px;margin:0 0 12px;color:#425560;font-size:14px}
+cite{display:block;font-style:normal;font-weight:700;color:var(--ink);margin-top:8px}
+.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.social{display:flex;align-items:center;gap:11px;min-height:66px;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:15px;text-decoration:none;color:var(--ink);font-weight:650;font-size:14px}
+.social:last-child{grid-column:1/-1}.social-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:11px;background:var(--blue-soft)}
+.social-icon svg{width:22px;height:22px;display:block}
+.social.instagram .social-icon{background:#f8eaf0;color:#bd477d}.social.telegram .social-icon{background:#e5f2f8;color:#2798c9}.social.whatsapp .social-icon{background:#e7f4eb;color:#269653}.social.yandex .social-icon{background:#fff0e8;color:#e35d37}.social.gis .social-icon{background:#e9f2e8;color:#438e50}
+.place-line{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}.place-line svg{width:21px;height:21px;flex:0 0 21px;color:var(--accent);margin-top:2px}
+.install{background:#eef2f1;border-radius:15px;padding:15px;font-size:14px}.install b{color:var(--ink)}
+footer{font-size:12px;line-height:1.8;padding:24px 20px 30px;background:#e8eeee;color:#536671}footer a{color:var(--blue);text-decoration:none}
+nav{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;gap:9px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:rgba(246,247,245,.94);border-top:1px solid var(--line);backdrop-filter:blur(14px)}
+nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .b:first-child{background:var(--blue)}nav .b.o{background:#fff}
+@media(min-width:600px){header{padding-top:38px}section{padding:34px 24px}.social-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.social,.social:last-child{grid-column:auto;flex-direction:column;justify-content:center;gap:7px;text-align:center;min-height:92px}.social-icon{width:38px;height:38px}}
 </style></head><body>
 <header><div class="w"><img src="logo.png" alt="Всегда клюёт: рыбак со спиннингом и крупная рыба"><h1>Всегда клюёт</h1>
 <p>Всё для рыбалки и кемпинга в Георгиевске. Позвоните, и мы подскажем, что взять.</p>
@@ -31,10 +45,16 @@ nav a{flex:1;margin:0;text-align:center;color:#fff}nav .b:first-child{color:#102
 <blockquote>Хороший ассортимент товаров для рыбалки и кемпинга. Всё соответствует описанию, доставка быстрая. Спасибо!<cite>Владимир Бережной</cite></blockquote>
 <p>Были у нас? Расскажите, как прошло.</p>
 <a class="b" href="https://yandex.ru/maps/-/CLhXRBOp">Отзыв на Яндекс Картах</a><a class="b o" href="https://2gis.ru/georgievsk/firm/70000001102223091">Отзыв в 2ГИС</a></section>
-<section><h2>Где мы</h2><p>г. Георгиевск, ул. Вехова, 7</p>
+<section><h2>Где мы</h2><div class="place-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>г. Георгиевск, ул. Вехова, 7</p></div>
 <a class="b" href="https://yandex.ru/maps/?rtext=~Георгиевск, улица Вехова, 7">Построить маршрут</a></section>
-<section><h2>Мы в соцсетях и мессенджерах</h2><a class="b" href="https://www.instagram.com/vsegda_kluet_/">Instagram</a><a class="b o" href="https://chat.whatsapp.com/GfauBKpZ49b1UR9q7V3gve">Группа WhatsApp</a><a class="b o" href="https://t.me/vsegda_kluet">Telegram</a></section>
-<section><h2>Установите на телефон</h2><p><b>Android:</b> меню ⋮ в Chrome, затем «Добавить на главный экран».<br><b>iPhone:</b> кнопка «Поделиться» в Safari, затем «На экран „Домой“».</p></section>
+<section><h2>Мы в соцсетях и мессенджерах</h2><div class="social-grid">
+<a class="social instagram" href="https://www.instagram.com/vsegda_kluet_/" aria-label="Instagram"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>Instagram</a>
+<a class="social telegram" href="https://t.me/vsegda_kluet" aria-label="Telegram"><span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.5 4.4 18.3 20c-.24 1.1-.9 1.35-1.83.84l-5.06-3.73-2.44 2.35c-.27.27-.5.5-1.02.5l.36-5.14 9.36-8.45c.4-.36-.09-.56-.62-.2L5.48 13.45.5 11.9c-1.08-.34-1.1-1.08.23-1.6L20.2 2.8c.9-.33 1.68.22 1.3 1.6Z"/></svg></span>Telegram</a>
+<a class="social whatsapp" href="https://chat.whatsapp.com/GfauBKpZ49b1UR9q7V3gve" aria-label="WhatsApp"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.9A8.2 8.2 0 1 1 20.2 11.7Z"/><path d="M8.5 7.8c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4 0 .7.5.9 1.3 1.6 2.2 2 .3.1.5.1.7-.1l.8-1c.2-.2.4-.2.7-.1l1.7.8c.3.1.4.3.4.5 0 .5-.3 1.4-.9 1.8-.6.5-1.3.7-2.2.5-1-.2-2.2-.8-3.4-1.8-1-.9-1.8-2.1-2.1-3.1-.3-1 .1-1.8.4-2.2Z"/></svg></span>WhatsApp</a>
+<a class="social yandex" href="https://yandex.ru/maps/?rtext=~Георгиевск, улица Вехова, 7" aria-label="Яндекс Карты"><span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.8a8 8 0 0 0-8 8c0 5.7 8 12.4 8 12.4s8-6.7 8-12.4a8 8 0 0 0-8-8Zm0 11.1a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Z"/></svg></span>Яндекс Карты</a>
+<a class="social gis" href="https://2gis.ru/georgievsk/firm/70000001102223091" aria-label="2ГИС"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5 10 3l5 2 5-2v15l-5 2-5-2-6 2v-14.5Z"/><path d="M10 3v15m5-13v15"/><circle cx="15.2" cy="9.3" r="2.1" fill="currentColor" stroke="none"/></svg></span>2ГИС</a>
+</div></section>
+<section><h2>Установите на телефон</h2><div class="install"><b>Android:</b> меню ⋮ в Chrome, затем «Добавить на главный экран».<br><b>iPhone:</b> кнопка «Поделиться» в Safari, затем «На экран „Домой“».</div></section>
 </main>
 <footer><div class="w">ИП Андрощук Павел Сергеевич<br>ИНН 262518436731, ОГРНИП 325265100088362<br>
 <a href="https://vsegdakluet.tilda.ws/page150200503.html">Публичная оферта</a><br><a href="https://vsegdakluet.tilda.ws/123">Политика конфиденциальности</a><br><a href="https://vsegdakluet.tilda.ws/page150201213.html">Согласие на обработку данных</a></div></footer>
