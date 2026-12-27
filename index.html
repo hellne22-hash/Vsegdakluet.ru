@@ -25,6 +25,19 @@ cite{display:block;font-style:normal;font-weight:700;color:var(--ink);margin-top
 .review-content{min-width:0}
 .review-content cite{margin-top:9px}
 .review-note{font-size:11px;color:var(--muted);margin-top:10px}
+.review-invite{margin-top:20px;padding:18px;background:linear-gradient(145deg,#edf3f4,#f4f6f2);border:1px solid #d7e2e3;border-radius:18px}
+.review-invite>strong{display:block;font-size:18px;line-height:1.25;color:var(--ink);margin-bottom:7px}
+.review-invite>p{font-size:13px;line-height:1.45;color:#5b6d76;margin-bottom:13px}
+.review-actions{display:grid;gap:10px}
+.review-link{display:flex;align-items:center;gap:12px;min-height:68px;padding:11px 13px;background:#fff;border:1px solid #dce5e5;border-radius:14px;text-decoration:none;color:var(--ink);box-shadow:0 3px 10px rgba(23,43,56,.045)}
+.review-link-icon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:11px;font-size:19px;font-weight:800}
+.yandex-review .review-link-icon{background:#fff0e8;color:#df5d38}
+.gis-review .review-link-icon{background:#e9f3e8;color:#438e50;font-size:12px}
+.review-link b,.review-link small{display:block}
+.review-link b{font-size:14px;line-height:1.3}
+.review-link small{font-size:12px;color:var(--muted);margin-top:2px}
+.review-arrow{margin-left:auto;font-size:22px;color:var(--blue)}
+@media(min-width:600px){.review-actions{grid-template-columns:1fr 1fr}}
 .social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .social{display:flex;align-items:center;gap:11px;min-height:66px;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:15px;text-decoration:none;color:var(--ink);font-weight:650;font-size:14px}
 .social:last-child{grid-column:1/-1}.social-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:11px;background:var(--blue-soft)}
@@ -121,10 +134,15 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 <section><h2>Отзывы покупателей</h2>
 <blockquote class="review-card"><img class="review-avatar" src="/avatar-vladislav-nigay.webp" alt="Иллюстративный портрет"><div class="review-content">Отличные товары и сервис! Всё, что нужно для рыбалки, можно найти в этом магазине. Рекомендую!<cite>Владислав Нигай</cite></div></blockquote>
 <blockquote class="review-card"><img class="review-avatar" src="/avatar-vladislav-lopyshov.webp" alt="Иллюстративный портрет"><div class="review-content">Очень доволен покупкой! Товары качественные, цены доступные. Обязательно буду рекомендовать друзьям-рыболовам.<cite>Владислав Лопышов</cite></div></blockquote>
-<blockquote class="review-card"><img class="review-avatar" src="/avatar-vladimir-berezhnoi.webp" alt="Иллюстративный портрет"><div class="review-content">Хороший ассортимент товаров для рыбалки и кемпинга. Всё соответствует описанию, доставка быстрая. Спасибо!<cite>Владимир Бережной</cite></div></blockquote>
+<blockquote class="review-card"><img class="review-avatar" src="/avatar-vladimir-berezhnoi.webp" alt="Иллюстративный портрет"><div class="review-content">Хороший ассортимент товаров для рыбалки и кемпинга. Всё соответствует описанию, доставка быстрая. Спасибо!<cite>Анна Дягилева</cite></div></blockquote>
 <p class="review-note">Портреты — иллюстративные изображения, не фотографии авторов отзывов.</p>
-<p>Были у нас? Расскажите, как прошло.</p>
-<a class="b" href="https://yandex.ru/maps/-/CLhXRBOp">Отзыв на Яндекс Картах</a><a class="b o" href="https://2gis.ru/georgievsk/firm/70000001102223091">Отзыв в 2ГИС</a></section>
+<div class="review-invite">
+<strong>Понравился магазин? Оставьте отзыв</strong>
+<p>Ваше мнение поможет другим рыболовам выбрать магазин. Нажмите на нужную площадку — страница отзывов откроется сразу.</p>
+<div class="review-actions">
+<a class="review-link yandex-review" href="https://yandex.ru/maps/-/CLhXRBOp"><span class="review-link-icon">Я</span><span><b>Оставить отзыв</b><small>на Яндекс Картах</small></span><span class="review-arrow">→</span></a>
+<a class="review-link gis-review" href="https://2gis.ru/georgievsk/firm/70000001102223091"><span class="review-link-icon">2ГИС</span><span><b>Оставить отзыв</b><small>в 2ГИС</small></span><span class="review-arrow">→</span></a>
+</div></div></section>
 <section><h2>Где мы</h2><div class="place-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>г. Георгиевск, ул. Вехова, 7</p></div>
 <a class="b" href="https://yandex.ru/maps/?rtext=~44.138618%2C43.457215&rtt=auto">Построить маршрут</a></section>
 <section><h2>Мы в соцсетях и мессенджерах</h2><div class="social-grid">
