@@ -18,8 +18,13 @@ a{color:var(--blue)}.b{display:inline-flex;align-items:center;justify-content:ce
 .b.o{background:#fff;color:var(--blue);border:1px solid #d5dfe1}
 li{list-style:none}ul{padding:0}.p{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 16px}
 .p li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}.p li:last-child{border-bottom:0}.p b{white-space:nowrap;color:var(--blue);font-size:15px}
-blockquote{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:15px 16px;margin:0 0 12px;color:#425560;font-size:14px}
+blockquote{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:15px;padding:15px 16px;margin:0 0 12px;color:#425560;font-size:14px}
 cite{display:block;font-style:normal;font-weight:700;color:var(--ink);margin-top:8px}
+.review-card{display:flex;align-items:flex-start;gap:13px}
+.review-avatar{width:62px;height:62px;flex:0 0 62px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 2px 9px rgba(23,43,56,.14)}
+.review-content{min-width:0}
+.review-content cite{margin-top:9px}
+.review-note{font-size:11px;color:var(--muted);margin-top:10px}
 .social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .social{display:flex;align-items:center;gap:11px;min-height:66px;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:15px;text-decoration:none;color:var(--ink);font-weight:650;font-size:14px}
 .social:last-child{grid-column:1/-1}.social-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:11px;background:var(--blue-soft)}
@@ -114,9 +119,10 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 <section><h2>Доставка по России и СНГ</h2><img class="section-art" src="/delivery.webp.PNG" alt="Доставка товаров магазина «Всегда клюёт» по России и странам СНГ, постоплата через СДЭК"><div class="promo-copy"><strong>Доставляем по всей стране и за её пределы</strong><p>Отправляем товары по всей России и в страны СНГ. Подберём удобный способ доставки с учётом вашего заказа и региона.</p><p>Также доступна постоплата при получении заказа через СДЭК.</p></div></section>
 <section><h2>Оплата любым удобным способом</h2><img class="section-art" src="/payment.webp.PNG" alt="Оплата по QR-коду на расчётный счёт и рассрочка через Robokassa"><div class="promo-copy"><strong>Выбирайте удобный вариант оплаты</strong><div class="promo-points"><div class="promo-point"><span>✓</span><div>Оплата по QR-коду напрямую на расчётный счёт ИП.</div></div><div class="promo-point"><span>✓</span><div>Рассрочка через партнёров Robokassa: Подели, Яндекс Сплит, ОТП Банк и другие доступные сервисы.</div></div><div class="promo-point"><span>✓</span><div>Постоплата при получении товара через СДЭК.</div></div></div><p style="margin-top:10px">Доступность отдельных способов оплаты зависит от условий сервиса и параметров заказа.</p></div></section>
 <section><h2>Отзывы покупателей</h2>
-<blockquote>Отличные товары и сервис! Всё, что нужно для рыбалки, можно найти в этом магазине. Рекомендую!<cite>Владислав Нигай</cite></blockquote>
-<blockquote>Очень доволен покупкой! Товары качественные, цены доступные. Обязательно буду рекомендовать друзьям-рыболовам.<cite>Владислав Лопышов</cite></blockquote>
-<blockquote>Хороший ассортимент товаров для рыбалки и кемпинга. Всё соответствует описанию, доставка быстрая. Спасибо!<cite>Владимир Бережной</cite></blockquote>
+<blockquote class="review-card"><img class="review-avatar" src="/avatar-vladislav-nigay.webp" alt="Иллюстративный портрет"><div class="review-content">Отличные товары и сервис! Всё, что нужно для рыбалки, можно найти в этом магазине. Рекомендую!<cite>Владислав Нигай</cite></div></blockquote>
+<blockquote class="review-card"><img class="review-avatar" src="/avatar-vladislav-lopyshov.webp" alt="Иллюстративный портрет"><div class="review-content">Очень доволен покупкой! Товары качественные, цены доступные. Обязательно буду рекомендовать друзьям-рыболовам.<cite>Владислав Лопышов</cite></div></blockquote>
+<blockquote class="review-card"><img class="review-avatar" src="/avatar-vladimir-berezhnoi.webp" alt="Иллюстративный портрет"><div class="review-content">Хороший ассортимент товаров для рыбалки и кемпинга. Всё соответствует описанию, доставка быстрая. Спасибо!<cite>Владимир Бережной</cite></div></blockquote>
+<p class="review-note">Портреты — иллюстративные изображения, не фотографии авторов отзывов.</p>
 <p>Были у нас? Расскажите, как прошло.</p>
 <a class="b" href="https://yandex.ru/maps/-/CLhXRBOp">Отзыв на Яндекс Картах</a><a class="b o" href="https://2gis.ru/georgievsk/firm/70000001102223091">Отзыв в 2ГИС</a></section>
 <section><h2>Где мы</h2><div class="place-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><p>г. Георгиевск, ул. Вехова, 7</p></div>
