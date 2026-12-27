@@ -135,6 +135,22 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 .promo-points{display:grid;gap:8px;margin-top:11px}
 .promo-point{display:flex;align-items:flex-start;gap:9px;color:#425560}
 .promo-point span{color:var(--blue);font-weight:800;flex:0 0 auto}
+
+/* Subtle motion and scroll reveals */
+@keyframes softRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+header .w{animation:softRise .75s cubic-bezier(.2,.7,.2,1) both}
+.b,.social,.review-link,.p,.promo-copy,.section-art,.review-card{transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s ease,border-color .28s ease}
+.b:hover,.social:hover,.review-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(23,43,56,.10)}
+.section-art{transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.promo-copy:hover,.p:hover{box-shadow:0 8px 22px rgba(23,43,56,.055)}
+.review-card:hover{transform:translateX(2px);border-color:#d6e0e1}
+body.motion-ready main>section{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
+body.motion-ready main>section.is-visible{opacity:1;transform:translateY(0)}
+@media(hover:hover){.section-art:hover{transform:scale(1.012);box-shadow:0 13px 30px rgba(23,43,56,.11)}}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ body.motion-ready main>section{opacity:1;transform:none}
+}
 </style></head><body>
 <header><div class="w"><img src="logo.png" alt="Всегда клюёт: рыбак со спиннингом и крупная рыба"><h1>Всегда клюёт</h1>
 <p>Всё для рыбалки и кемпинга в Георгиевске. Позвоните, и мы подскажем, что взять.</p>
@@ -184,5 +200,22 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/115967276" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<script>
+(function(){
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var sections=document.querySelectorAll('main>section');
+  if(!('IntersectionObserver' in window)){return;}
+  document.body.classList.add('motion-ready');
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:0.08,rootMargin:'0px 0px -35px 0px'});
+  sections.forEach(function(section){observer.observe(section);});
+})();
+</script>
 <script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js')</script>
 </body></html>
