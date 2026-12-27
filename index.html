@@ -95,6 +95,14 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 
 .section-art{display:block;width:100%;height:auto;max-width:100%;border-radius:18px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(23,43,56,.07);margin:14px auto 0}
 .app-art{border-radius:18px}
+
+/* Text descriptions under the three approved promo images */
+.promo-copy{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px;color:#526673;font-size:14px;line-height:1.55}
+.promo-copy strong{display:block;color:var(--ink);font-size:16px;line-height:1.3;margin-bottom:6px}
+.promo-copy p+p{margin-top:7px}
+.promo-points{display:grid;gap:8px;margin-top:11px}
+.promo-point{display:flex;align-items:flex-start;gap:9px;color:#425560}
+.promo-point span{color:var(--blue);font-weight:800;flex:0 0 auto}
 </style></head><body>
 <header><div class="w"><img src="logo.png" alt="Всегда клюёт: рыбак со спиннингом и крупная рыба"><h1>Всегда клюёт</h1>
 <p>Всё для рыбалки и кемпинга в Георгиевске. Позвоните, и мы подскажем, что взять.</p>
@@ -103,8 +111,8 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 <section><h2>Товары и цены</h2><ul class="p">
 <li>Сумка для катушек<b>1 500 ₽</b></li><li>Тубус жёсткий<b>1 300 ₽</b></li><li>Подсачек DAYO 3 м<b>3 800 ₽</b></li></ul>
 <a class="b" href="https://www.avito.ru/brands/i91960252">Смотреть на Авито</a></section>
-<section><h2>Доставка по России и СНГ</h2><img class="section-art" src="/delivery.webp.PNG" alt="Доставка товаров магазина «Всегда клюёт» по России и странам СНГ, постоплата через СДЭК"></section>
-<section><h2>Оплата любым удобным способом</h2><img class="section-art" src="/payment.webp.PNG" alt="Оплата по QR-коду на расчётный счёт и рассрочка через Robokassa"></section>
+<section><h2>Доставка по России и СНГ</h2><img class="section-art" src="/delivery.webp.PNG" alt="Доставка товаров магазина «Всегда клюёт» по России и странам СНГ, постоплата через СДЭК"><div class="promo-copy"><strong>Доставляем по всей стране и за её пределы</strong><p>Отправляем товары по всей России и в страны СНГ. Подберём удобный способ доставки с учётом вашего заказа и региона.</p><p>Также доступна постоплата при получении заказа через СДЭК.</p></div></section>
+<section><h2>Оплата любым удобным способом</h2><img class="section-art" src="/payment.webp.PNG" alt="Оплата по QR-коду на расчётный счёт и рассрочка через Robokassa"><div class="promo-copy"><strong>Выбирайте удобный вариант оплаты</strong><div class="promo-points"><div class="promo-point"><span>✓</span><div>Оплата по QR-коду напрямую на расчётный счёт ИП.</div></div><div class="promo-point"><span>✓</span><div>Рассрочка через партнёров Robokassa: Подели, Яндекс Сплит, ОТП Банк и другие доступные сервисы.</div></div><div class="promo-point"><span>✓</span><div>Постоплата при получении товара через СДЭК.</div></div></div><p style="margin-top:10px">Доступность отдельных способов оплаты зависит от условий сервиса и параметров заказа.</p></div></section>
 <section><h2>Отзывы покупателей</h2>
 <blockquote>Отличные товары и сервис! Всё, что нужно для рыбалки, можно найти в этом магазине. Рекомендую!<cite>Владислав Нигай</cite></blockquote>
 <blockquote>Очень доволен покупкой! Товары качественные, цены доступные. Обязательно буду рекомендовать друзьям-рыболовам.<cite>Владислав Лопышов</cite></blockquote>
@@ -120,7 +128,7 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 <a class="social yandex" href="https://yandex.ru/maps/org/vsegda_klyuyot_/160026023298/" aria-label="Яндекс Карты"><span class="social-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.8a8 8 0 0 0-8 8c0 5.7 8 12.4 8 12.4s8-6.7 8-12.4a8 8 0 0 0-8-8Zm0 11.1a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2Z"/></svg></span>Яндекс Карты</a>
 <a class="social gis" href="https://2gis.ru/georgievsk/firm/70000001102223091" aria-label="2ГИС"><span class="social-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5 10 3l5 2 5-2v15l-5 2-5-2-6 2v-14.5Z"/><path d="M10 3v15m5-13v15"/><circle cx="15.2" cy="9.3" r="2.1" fill="currentColor" stroke="none"/></svg></span>2ГИС</a>
 </div></section>
-<section><h2>Сайт как приложение</h2><img class="section-art app-art" src="/app-install.webp.PNG" alt="Как добавить сайт «Всегда клюёт» на экран iPhone и Android"></section>
+<section><h2>Сайт как приложение</h2><img class="section-art app-art" src="/app-install.webp.PNG" alt="Как добавить сайт «Всегда клюёт» на экран iPhone и Android"><div class="promo-copy"><strong>Ваш магазин всегда под рукой</strong><p>Добавьте сайт «Всегда клюёт» на главный экран iPhone или Android — и открывайте его одним нажатием, как обычное приложение.</p><p>Установка занимает всего несколько секунд и не требует скачивания из App Store или Google Play.</p></div></section>
 </main>
 <footer><div class="w">ИП Андрощук Павел Сергеевич<br>ИНН 262518436731, ОГРНИП 325265100088362<br>
 <a href="/offer.html">Публичная оферта</a><br><a href="/privacy.html">Политика конфиденциальности</a><br><a href="/personal-data.html">Согласие на обработку данных</a></div></footer>
