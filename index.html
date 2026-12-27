@@ -136,20 +136,24 @@ nav a{flex:1;margin:0;min-height:48px;text-align:center;border-radius:14px}nav .
 .promo-point{display:flex;align-items:flex-start;gap:9px;color:#425560}
 .promo-point span{color:var(--blue);font-weight:800;flex:0 0 auto}
 
-/* Subtle motion and scroll reveals */
-@keyframes softRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-header .w{animation:softRise .75s cubic-bezier(.2,.7,.2,1) both}
-.b,.social,.review-link,.p,.promo-copy,.section-art,.review-card{transition:transform .28s cubic-bezier(.2,.7,.2,1),box-shadow .28s ease,border-color .28s ease}
-.b:hover,.social:hover,.review-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(23,43,56,.10)}
-.section-art{transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
-.promo-copy:hover,.p:hover{box-shadow:0 8px 22px rgba(23,43,56,.055)}
-.review-card:hover{transform:translateX(2px);border-color:#d6e0e1}
-body.motion-ready main>section{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1)}
-body.motion-ready main>section.is-visible{opacity:1;transform:translateY(0)}
-@media(hover:hover){.section-art:hover{transform:scale(1.012);box-shadow:0 13px 30px rgba(23,43,56,.11)}}
+/* Refined, more visible motion */
+@keyframes softRise{0%{opacity:0;transform:translateY(28px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes logoSettle{0%{opacity:0;transform:translateY(22px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1)}}
+header .w{animation:logoSettle 1s cubic-bezier(.18,.72,.24,1) both}
+header img{animation:logoSettle 1.15s .08s cubic-bezier(.18,.72,.24,1) both}
+.b,.social,.review-link,.p,.promo-copy,.section-art,.review-card{transition:transform .38s cubic-bezier(.18,.72,.24,1),box-shadow .38s ease,border-color .38s ease}
+.b:hover,.social:hover,.review-link:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(23,43,56,.14)}
+.b:active,.social:active,.review-link:active{transform:scale(.97)}
+.section-art{transition:transform .65s cubic-bezier(.18,.72,.24,1),box-shadow .45s ease}
+.promo-copy:hover,.p:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(23,43,56,.09)}
+.review-card:hover{transform:translateX(5px);border-color:#c8d8dc;box-shadow:0 8px 20px rgba(23,43,56,.07)}
+body.motion-ready main>section{opacity:0;transform:translateY(38px) scale(.985);filter:blur(3px);transition:opacity .9s ease,transform .9s cubic-bezier(.18,.72,.24,1),filter .9s ease}
+body.motion-ready main>section.is-visible{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+@media(hover:hover){.section-art:hover{transform:scale(1.025);box-shadow:0 16px 34px rgba(23,43,56,.14)}}
+@media(hover:none){.b:active,.social:active,.review-link:active{transform:scale(.97)}}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
- body.motion-ready main>section{opacity:1;transform:none}
+ body.motion-ready main>section{opacity:1;transform:none;filter:none}
 }
 </style></head><body>
 <header><div class="w"><img src="logo.png" alt="Всегда клюёт: рыбак со спиннингом и крупная рыба"><h1>Всегда клюёт</h1>
